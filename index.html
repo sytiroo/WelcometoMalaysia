@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Malaysia</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+   <style>
+    .card img {
+      height: 200px;
+      object-fit: cover;
+    }
+    .card {
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.03);
+    }
+  </style>
+
+  <style>
+    /* --- Custom CSS --- */
+    body {
+      font-family: 'Roboto', sans-serif;
+      background-color: #ffffff;
+      scroll-behavior: smooth;
+      h1 {
+    font-family: 'Lora', serif;
+  }
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #000000;
+    }
+    .navbar-brand, .nav-link {
+      color: white!important;
+    }
+    .nav-link:hover {
+        color: #fffefe !important;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://www.pentrental.com/wp-content/uploads/2019/06/Kuala_Lumpur-scaled.jpg') center/cover no-repeat;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+    }
+
+    /* About */
+    #about {
+      padding: 80px 20px;
+    }
+
+    #cuisine .card {
+      border: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+    #cuisine .card:hover {
+      transform: scale(1.05);
+    }
+
+    #attractions img {
+      border-radius: 10px;
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    #gallery img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      transition: transform 0.3s;
+    }
+    #gallery img:hover {
+      transform: scale(1.05);
+    }
+
+
+    /* Footer */
+    footer {
+      background-color: #000000;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Welcome to Malaysia</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon bg-light"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cuisine">Cuisine</a></li>
+          <li class="nav-item"><a class="nav-link" href="#attractions">Attractions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero text-center">
+    <div>
+      <h1 class="display-4 fw-bold">Selamat Datang ke Malaysia 🇲🇾</h1>
+      <p class="lead">Experience the beauty, culture, and flavours of our nation.</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="container text-center">
+    <h2 class="fw-bold mb-4">About Malaysia</h2>
+    <p class="mb-4">Malaysia is a vibrant country known for its cultural diversity, stunning islands, delicious food, and modern cities. From bustling Kuala Lumpur to peaceful Langkawi, every corner has its own charm.</p>
+  </section>
+
+  <!-- Cuisine -->
+  <section id="cuisine" class="container py-5">
+    <h2 class="text-center fw-bold mb-5">Famous Malaysian Cuisine</h2>
+    <div class="row text-center">
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://i.pinimg.com/1200x/40/5b/9f/405b9f6d860379ba2b3c233371cf4176.jpg" class="card-img-top" alt="Nasi Lemak">
+          <div class="card-body">
+            <h5 class="card-title">Nasi Lemak</h5>
+            <p class="card-text">A fragrant coconut rice dish served with sambal, egg, and anchovies.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://i.pinimg.com/1200x/2c/bb/6c/2cbb6ca2f93ff02a2bfe759853839467.jpg" class="card-img-top" alt="Char Kuey Teow">
+          <div class="card-body">
+            <h5 class="card-title">Char Kuey Teow</h5>
+            <p class="card-text">Stir-fried flat noodles with prawns, eggs, and soy sauce Penang’s pride!</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 mb-4">
+        <div class="card">
+          <img src="https://i.pinimg.com/736x/68/f9/30/68f93040f3f4310466a0dd9a374ca45c.jpg" class="card-img-top" alt="Roti Canai">
+          <div class="card-body">
+            <h5 class="card-title">Roti Canai</h5>
+            <p class="card-text">Flaky, crispy bread served with dhal or curry.A Malaysian breakfast classic.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Attractions -->
+  <section id="attractions" class="container py-5">
+    <h2 class="text-center fw-bold mb-5">Top Attractions</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <img src="https://i.pinimg.com/1200x/c7/da/ae/c7daae5aeb0088378a52e8edf3d4a688.jpg" alt="Petronas Towers">
+        <p class="text-center mt-2">Petronas Twin Towers, Kuala Lumpur</p>
+      </div>
+      <div class="col-md-4">
+        <img src="https://i.pinimg.com/736x/c5/01/2b/c5012b8ed14e2e693c2e1a7cba19d809.jpg" alt="Langkawi Island">
+        <p class="text-center mt-2">Langkawi,Kedah</p>
+      </div>
+      <div class="col-md-4">
+        <img src="https://i.pinimg.com/736x/d3/e8/f9/d3e8f9bd8b6c02b4bb3a9c8cf6d4ba69.jpg" alt="Penang Street Art">
+        <p class="text-center mt-2">Penang Street Art, Georgetown</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="container py-5">
+    <h2 class="text-center fw-bold mb-5">Gallery</h2>
+    <div class="row">
+      <div class="col-6 col-md-3">
+        <img src="https://i.pinimg.com/1200x/f1/e1/6f/f1e16f1dab01ad7979845340edb91af4.jpg" alt="Malaysia">
+       <p class="text-center mt-2">Pulau Sipadan,Sabah</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://i.pinimg.com/1200x/f4/33/ba/f433ba6736863ecf03a19bc9e58dc758.jpg" alt="Malaysia">
+         <p class="text-center mt-2">Malaysia Culture</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://i.pinimg.com/1200x/9f/8c/a1/9f8ca169eccb6b3675bb289538c356d9.jpg" alt="Malaysia">
+         <p class="text-center mt-2">Malaysia Cuisine</p>
+      </div>
+      <div class="col-6 col-md-3">
+        <img src="https://i.pinimg.com/736x/5d/fb/b5/5dfbb575bb22884cef376885419dc6da.jpg" alt="Malaysia">
+         <p class="text-center mt-2">Tugu Negara</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Welcome to Malaysia | Follow us on 🌐</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
